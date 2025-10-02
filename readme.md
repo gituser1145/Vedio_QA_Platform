@@ -37,14 +37,14 @@
 ### 安装步骤
 1. **克隆代码仓库**
    ```bash
-   git clone https://github.com/your-username/youtube-video-transcript-crawler.git
-   cd youtube-video-transcript-crawler
+   git clone https://github.com/gituser1145/Vedio_QA_Platform.git
+   cd Vedio_QA_Platform
    ```
 
 2. **创建并激活虚拟环境**
    ```bash
    # Conda 环境（推荐）
-   conda create -n youtube-crawler python=3.9 -y
+   conda create -n youtube-crawler python=3.10 -y
    conda activate youtube-crawler
 
    # 或使用 pip 虚拟环境
